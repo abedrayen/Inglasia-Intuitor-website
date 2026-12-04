@@ -1357,3 +1357,108 @@
 
 /* Preview mode bar (noindex preview pages only). */
 .blog-preview-bar{position:sticky;top:78px;z-index:5;margin:-24px auto 24px;max-width:720px;padding:8px 14px;text-align:center;font-family:var(--body);font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--parchment);background:var(--admiralty);border:1px solid var(--antique-gold)}
+
+/* Liquid glass diagram variant (diagrams also shared as LinkedIn images) */
+.blog-diagram--glass {
+  padding: 36px 36px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 18px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 10% 14%, rgba(212, 174, 92, 0.42), transparent 40%),
+    radial-gradient(circle at 92% 88%, rgba(28, 58, 95, 0.40), transparent 46%),
+    radial-gradient(circle at 74% 6%, rgba(18, 43, 79, 0.20), transparent 38%),
+    radial-gradient(circle at 18% 92%, rgba(184, 150, 58, 0.22), transparent 36%),
+    linear-gradient(135deg, #f6f1e6 0%, #e9edf3 55%, #dde4ee 100%);
+  box-shadow: 0 20px 44px rgba(18, 43, 79, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.blog-diagram--glass::before {
+  display: none;
+}
+
+.blog-post-body .blog-diagram-logo {
+  position: absolute;
+  top: 24px;
+  right: 26px;
+  width: 48px;
+  height: auto;
+  margin: 0;
+}
+
+.blog-diagram--glass .blog-diagram-kicker,
+.blog-diagram--glass .blog-diagram-title {
+  padding-right: 72px;
+}
+
+.blog-diagram--glass .blog-flow-question,
+.blog-diagram--glass .blog-flow-card {
+  background: rgba(255, 255, 255, 0.46);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 14px;
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  box-shadow: 0 10px 26px rgba(18, 43, 79, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.blog-diagram--glass .blog-flow-question {
+  border-color: rgba(184, 150, 58, 0.55);
+}
+
+.blog-diagram--glass .blog-flow-card {
+  font-size: 15px;
+}
+
+.blog-diagram--glass .blog-flow-card strong {
+  font-size: 22px;
+}
+
+.blog-diagram--glass .blog-flow-card--dark {
+  background: rgba(18, 43, 79, 0.80);
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 12px 28px rgba(10, 26, 51, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.blog-diagram--glass .blog-flow-label {
+  font-size: 11.5px;
+}
+
+.blog-diagram--glass .blog-flow-note {
+  margin-top: 22px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--antique-gold);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.40);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  font-size: 17px;
+  line-height: 1.5;
+  color: rgba(15, 26, 46, 0.88);
+}
+
+.blog-diagram--glass figcaption {
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(15, 26, 46, 0.8);
+}
+
+@media (max-width: 720px) {
+  .blog-diagram--glass {
+    padding: 28px 20px 24px;
+  }
+
+  .blog-post-body .blog-diagram-logo {
+    top: 18px;
+    right: 18px;
+    width: 38px;
+  }
+
+  .blog-diagram--glass .blog-diagram-kicker,
+  .blog-diagram--glass .blog-diagram-title {
+    padding-right: 52px;
+  }
+
+  .blog-diagram--glass .blog-flow-note {
+    font-size: 16px;
+  }
+}
