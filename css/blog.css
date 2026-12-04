@@ -1431,13 +1431,13 @@
   background: rgba(255, 255, 255, 0.40);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
-  font-size: 17px;
-  line-height: 1.5;
-  color: rgba(15, 26, 46, 0.88);
+  font-size: 20px;
+  line-height: 1.45;
+  color: rgba(15, 26, 46, 0.9);
 }
 
 .blog-diagram--glass figcaption {
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.55;
   color: rgba(15, 26, 46, 0.8);
 }
@@ -1459,6 +1459,10 @@
   }
 
   .blog-diagram--glass .blog-flow-note {
+    font-size: 18px;
+  }
+
+  .blog-diagram--glass figcaption {
     font-size: 16px;
   }
 }
