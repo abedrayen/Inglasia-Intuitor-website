@@ -1428,7 +1428,17 @@
 
 .blog-diagram--glass .blog-flow-label {
   grid-column: 1 / -1;
-  font-size: 10.5px;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+}
+
+.blog-diagram--glass .blog-flow-question span {
+  font-size: 12.5px;
+  letter-spacing: 0.16em;
+}
+
+.blog-post-body .blog-diagram--glass .blog-diagram-kicker {
+  font-size: 12.5px;
 }
 
 .blog-diagram--glass .blog-flow-card {
@@ -1487,5 +1497,9 @@
 
   .blog-diagram--glass figcaption {
     font-size: 13.5px;
+  }
+
+  .blog-diagram--glass .blog-flow-label {
+    font-size: 12px;
   }
 }
