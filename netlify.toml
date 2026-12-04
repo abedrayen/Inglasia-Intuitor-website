@@ -49,6 +49,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog-quality-culture-pharmaceutical-industry.html"
+  to = "/blog-quality-culture-pharmaceutical-industry"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-deviation-classification-gmp.html"
   to = "/blog-deviation-classification-gmp"
   status = 301
